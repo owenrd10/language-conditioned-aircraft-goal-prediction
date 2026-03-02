@@ -1,0 +1,8 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# results
+results/*.csv
+# pycache
+**/__pycache__/
