@@ -1,8 +1,10 @@
 # Language Conditioning Improves Aircraft Goal Prediction in Non-Towered Airspace
 
-To train the goal prediction model, run `python scripts/train.py`.
-To evaluate the model, run `python scripts/test.py`
-Training, evaluation, and model hyperparameters are defined in `config/default.py`
+Install [pixi](https://pixi.prefix.dev/latest/installation/), this repository uses pixi for package management.
+
+- To train the goal prediction model, run `pixi run python scripts/train.py`.
+- To evaluate the model, run `pixi run python scripts/test.py`
+- Training, evaluation, and model hyperparameters are defined in `config/default.py`
 
 ## TODOs
 - [x] Training script
